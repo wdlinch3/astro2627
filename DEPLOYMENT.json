@@ -2,6 +2,6 @@
   "local_preview": false,
   "minicourse_catalog_url": "https://activities.tjhsst.edu/astro/minicourses/",
   "minicourses": "scripts/minicourses.json",
-  "source_commit": "91fabd341421f2faef53bef4ac6131b12f1844f5",
+  "source_commit": "b87fbac916ae7af32da4d8ae77a61d879d514ca7",
   "source_repository": "https://github.com/wdlinch3/wdlinch3.github.io"
 }
